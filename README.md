@@ -6,3 +6,4 @@
 
 [![committers.top badge](https://user-badge.committers.top/uruguay_private/fausanchez.svg)](https://user-badge.committers.top/uruguay_private/fausanchez)
 
+[![GitHub Streak](https://streak-stats.demolab.com?user=fausanchez)](https://git.io/streak-stats)
